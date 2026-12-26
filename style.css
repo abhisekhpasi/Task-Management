@@ -1,0 +1,418 @@
+
+/* Global Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #635bdb;
+    --primary-dark: #4941b5;
+    --background: #f5f6fc;
+    --white: #ffffff;
+    --text: #252744;
+    --muted: #777d96;
+    --border: #e7e8f0;
+    --light-purple: #f0efff;
+    --success: #16a36a;
+    --shadow: 0 5px 20px rgba(37, 39, 68, 0.06);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #635bdb, #8176ed);
+    color: var(--white);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e9e7ff;
+    font-size: 1.05rem;
+}
+
+/* Navigation Bar */
+
+nav {
+    background-color: var(--white);
+    padding: 18px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* Main Content */
+
+main {
+    width: 88%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+/* Sections and Cards */
+
+section,
+aside {
+    background-color: var(--white);
+    padding: 32px;
+    margin-bottom: 28px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.3s ease;
+}
+
+section:hover,
+aside:hover {
+    box-shadow: 0 8px 25px rgba(37, 39, 68, 0.09);
+}
+
+h2 {
+    color: var(--text);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+section p,
+aside p {
+    color: var(--muted);
+}
+
+/* Add Task Form */
+
+#add-task form {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#add-task label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+    color: var(--text);
+}
+
+#add-task input#task,
+#add-task select,
+#add-task textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background-color: #fafaff;
+    color: var(--text);
+    font-size: 0.95rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+#add-task input#task:focus,
+#add-task select:focus,
+#add-task textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(99, 91, 219, 0.12);
+    background-color: var(--white);
+}
+
+#add-task textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Add Task Button */
+
+.add-button {
+    width: fit-content;
+    padding: 12px 30px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 9px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.add-button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(99, 91, 219, 0.25);
+}
+
+.add-button:active {
+    transform: translateY(0);
+}
+
+/* Task List */
+
+#my-tasks ul {
+    margin-top: 22px;
+    padding-left: 0;
+    list-style: none;
+}
+
+#my-tasks li {
+    background-color: #fafaff;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 17px 20px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+#my-tasks li:hover {
+    background-color: var(--light-purple);
+    border-color: #d8d3ff;
+    transform: translateX(4px);
+}
+
+#my-tasks li label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+#my-tasks li p {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-left: auto;
+}
+
+/* Task Summary Table */
+
+#task-summary {
+    overflow: hidden;
+}
+
+#task-summary table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#task-summary th,
+#task-summary td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+#task-summary th {
+    background-color: var(--primary);
+    color: var(--white);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+#task-summary td {
+    color: var(--muted);
+    background-color: var(--white);
+}
+
+#task-summary tr:last-child td {
+    border-bottom: none;
+}
+
+#task-summary tbody tr:hover td {
+    background-color: #f7f6ff;
+}
+
+/* About Section */
+
+#about article {
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+#about strong {
+    color: var(--primary);
+}
+
+/* Aside Section */
+
+aside ol {
+    padding-left: 25px;
+}
+
+aside li {
+    color: var(--muted);
+    margin-bottom: 12px;
+    padding-left: 5px;
+}
+
+aside li::marker {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Footer */
+
+footer {
+    background-color: #252744;
+    color: var(--white);
+    text-align: center;
+    padding: 32px 15px;
+    margin-top: 45px;
+}
+
+footer p {
+    color: #d0d1e0;
+}
+
+footer a {
+    color: #bcb6ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+/* Tablet Responsive Design */
+
+@media (max-width: 768px) {
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    section,
+    aside {
+        padding: 24px;
+    }
+
+    #task-summary table {
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 1.65rem;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    section,
+    aside {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    #my-tasks li {
+        gap: 9px;
+        padding: 14px;
+    }
+
+    #my-tasks li p {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    #task-summary {
+        overflow-x: auto;
+    }
+
+    #task-summary table {
+        min-width: 450px;
+    }
+
+    .add-button {
+        width: 100%;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}

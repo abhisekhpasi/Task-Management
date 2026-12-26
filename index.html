@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <!-- Header Section -->
+    <header>
+
+        <h1>My To-Do List</h1>
+
+        <p>Manage your daily tasks easily.</p>
+
+    </header>
+
+
+    <!-- Navigation Section -->
+    <nav>
+
+        <a href="#add-task">Add Task</a> |
+
+        <a href="#my-tasks">My Tasks</a> |
+
+        <a href="#task-summary">Task Summary</a> |
+
+        <a href="#about">About</a>
+
+    </nav>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Add Task Section -->
+        <section id="add-task">
+
+            <h2>Add New Task</h2>
+
+            <article>
+
+                <form>
+
+                    <!-- Task Name -->
+                    <label for="task">Task Name:</label>
+
+                    <input
+                        type="text"
+                        id="task"
+                        name="task"
+                        placeholder="Enter your task"
+                    >
+
+                    <br><br>
+
+
+                    <!-- Task Priority -->
+                    <p>Select Task Priority:</p>
+
+                    <input
+                        type="radio"
+                        id="high"
+                        name="priority"
+                        value="high"
+                    >
+
+                    <label for="high">High</label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="medium"
+                        name="priority"
+                        value="medium"
+                    >
+
+                    <label for="medium">Medium</label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="low"
+                        name="priority"
+                        value="low"
+                    >
+
+                    <label for="low">Low</label>
+
+                    <br><br>
+
+
+                    <!-- Task Category -->
+                    <label for="category">
+                        Select Category:
+                    </label>
+
+                    <select id="category" name="category">
+
+                        <option value="study">Study</option>
+
+                        <option value="personal">Personal</option>
+
+                        <option value="work">Work</option>
+
+                        <option value="other">Other</option>
+
+                    </select>
+
+                    <br><br>
+
+
+                    <!-- Task Description -->
+                    <label for="description">
+                        Task Description:
+                    </label>
+
+                    <br>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="4"
+                        cols="30"
+                        placeholder="Enter task details"
+                    ></textarea>
+
+                    <br><br>
+
+
+                    <!-- Task Reminder Options -->
+                    <p>Select Reminder Options:</p>
+
+                    <input
+                        type="checkbox"
+                        id="morning"
+                        name="reminder"
+                        value="morning"
+                    >
+
+                    <label for="morning">Morning</label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        id="evening"
+                        name="reminder"
+                        value="evening"
+                    >
+
+                    <label for="evening">Evening</label>
+
+                    <br><br>
+
+
+                    <!-- Submit Button -->
+                    <input type="submit" value="Add Task">
+
+                </form>
+
+            </article>
+
+        </section>
+
+
+        <!-- My Tasks Section -->
+        <section id="my-tasks">
+
+            <h2>My Tasks</h2>
+
+            <p>Here are your daily tasks:</p>
+
+            <ul>
+
+                <li>
+                    <input type="checkbox" id="task1">
+
+                    <label for="task1">
+                        Learn HTML
+                    </label>
+
+                    <p>
+                        Priority: <strong>High</strong>
+                    </p>
+                </li>
+
+
+                <li>
+                    <input type="checkbox" id="task2">
+
+                    <label for="task2">
+                        Practice JavaScript
+                    </label>
+
+                    <p>
+                        Priority: <strong>Medium</strong>
+                    </p>
+                </li>
+
+
+                <li>
+                    <input type="checkbox" id="task3">
+
+                    <label for="task3">
+                        Learn React
+                    </label>
+
+                    <p>
+                        Priority: <strong>Low</strong>
+                    </p>
+                </li>
+
+
+                <li>
+                    <input type="checkbox" id="task4">
+
+                    <label for="task4">
+                        <s>Complete HTML Notes</s>
+                    </label>
+
+                    <p>
+                        <strong>Completed</strong>
+                    </p>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Task Summary Section -->
+        <section id="task-summary">
+
+            <h2>Task Summary</h2>
+
+            <table border="1">
+
+                <tr>
+                    <th>Task Name</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Learn HTML</td>
+                    <td>High</td>
+                    <td>Pending</td>
+                </tr>
+
+                <tr>
+                    <td>Practice JavaScript</td>
+                    <td>Medium</td>
+                    <td>Pending</td>
+                </tr>
+
+                <tr>
+                    <td>Learn React</td>
+                    <td>Low</td>
+                    <td>Pending</td>
+                </tr>
+
+                <tr>
+                    <td>Complete HTML Notes</td>
+                    <td>High</td>
+                    <td>Completed</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Aside Section -->
+        <aside>
+
+            <h2>Daily Productivity Tips</h2>
+
+            <ol>
+
+                <li>Complete important tasks first.</li>
+
+                <li>Manage your study time.</li>
+
+                <li>Review completed tasks.</li>
+
+            </ol>
+
+        </aside>
+
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About This App</h2>
+
+            <article>
+
+                <p>
+                    This is a simple
+                    <strong>To-Do List Application</strong>.
+                </p>
+
+                <p>
+                    Its purpose is to help users
+                    <em>organize daily activities</em>.
+                </p>
+
+                <p>
+                    Complete your tasks and improve your
+                    productivity &rarr;
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer>
+
+        <p>
+            &copy; 2026 My To-Do List.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Created by Abhishesh Pasi.
+        </p>
+
+        <a href="#add-task">Back to Top</a>
+
+    </footer>
+
+//script section
+<script src="script.js"></script>
+
+</body>
+</html>
